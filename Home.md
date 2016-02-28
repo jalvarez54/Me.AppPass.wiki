@@ -10,4 +10,6 @@ Welcome to the Me.AppPass wiki!
 
 ![UI-Protected application active](https://github.com/jalvarez54/Me.AppPass/blob/master/Media/UI-Protected%20application%20active.PNG)
 
+![UI-Admin mode](https://github.com/jalvarez54/Me.AppPass/blob/master/Media/UI-Admin%20mode.PNG)
+
 
